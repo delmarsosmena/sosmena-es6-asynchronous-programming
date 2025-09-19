@@ -1,0 +1,76 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background: #f5f7fa;
+    color: #333;
+    line-height: 1.6;
+    padding: 20px;
+}
+
+header {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+header h1 {
+    font-size: 2em;
+    color: #2c3e50;
+}
+
+header p {
+    font-size: 1em;
+    color: #7f8c8d;
+}
+
+#output {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+#output div {
+    background: #ffffff;
+    padding: 15px 20px;
+    border-radius: 12px;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+}
+
+#output h2 {
+    color: #2980b9;
+    margin-bottom: 10px;
+}
+
+.student {
+    padding: 5px 0;
+}
+
+.bold {
+    font-weight: bold;
+    color: #c0392b;
+}
+
+footer {
+    text-align: center;
+    margin-top: 40px;
+    color: #7f8c8d;
+    font-size: 0.9em;
+}
+
+#output div:hover {
+    transform: translateY(-2px);
+    transition: transform 0.2s ease;
+}
+
+body a {
+    color: #2980b9;
+    text-decoration: none;
+}
+
+body a:hover {
+    text-decoration: underline;
+}
