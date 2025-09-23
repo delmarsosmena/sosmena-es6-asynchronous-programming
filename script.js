@@ -83,15 +83,17 @@ async function displayData() {
 
     const instructorsDiv = document.createElement('div');
     instructorsDiv.innerHTML = "<h2>Instructors:</h2>";
+
     data.instructors.forEach(i => {
-        const courseTaught = data.courses.find(c => c.title === i.subject);
-        const div = document.createElement('div');
-        div.textContent = `- ${i.name} → Taught: ${courseTaught ? courseTaught.title : 'N/A'}`;
-        instructorsDiv.appendChild(div);
-    });
+    const subjects = Array.isArray(i.subject) ? i.subject : [i.subject];
+    const div = document.createElement('div');
+    div.textContent = `${i.name} - ${subjects.join(" & ")}`;
+    instructorsDiv.appendChild(div);
+});
+
+
     output.appendChild(instructorsDiv);
 }
 
 fetchDataWithPromises();
 displayData();
-            
