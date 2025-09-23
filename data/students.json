@@ -59,20 +59,18 @@
         }
     ],
         "instructors": [
-            {
-                "id": 1,
-                "name": "Sunghoon",
-                "subject": "Computer Science"
+            { 
+                "id": 1, "name": "Sunghoon",
+                "subject": "Modern JavaScript & Next js Prerequisites" 
             },
-            {
-                "id": 2,
-                "name": "Heeseung",
-                "subject": "Software Engineering"
+            { 
+                "id": 2, "name": "Heeseung", 
+                "subject": "Data Science Fundamentals" 
             },
-            {
-                "id": 3,
-                "name": "Jungwon",
-                "subject": "Cybersecurity"
+            { 
+                "id": 3, "name": "Jungwon", 
+                "subject": "Cybersecurity and Networks" 
             }
         ]
+
 }
